@@ -152,3 +152,9 @@ async def _draw_sprite_and_text(session, draw, img, pkmn, x1, y1, x2, y2, cell_s
     text_x = x1 + (cell_size - text_width) // 2
     text_y = y2 - 14
     draw.text((text_x, text_y), pkmn, fill="black", font=font)
+
+
+# ==========================================================
+# =====================   35 MONS UU   =====================
+# ==========================================================
+

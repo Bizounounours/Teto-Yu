@@ -26,17 +26,21 @@ async def on_ready():
     except Exception as e:
         print(f"Error syncing: {e}")
 
-@app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
+
 # --- COMMANDS ---
 
 @bot.tree.command(name="hello", description="Say hello")
+@app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
+@app_commands.allowed_installs(guilds=True, users=True)
 async def hello_slash(interaction: discord.Interaction):
     await interaction.response.send_message(f"Hello I'm {bot.user.name}")
 
 
 # Command to launch a 35 Lockout waiting room with optional custom Pokemon list
 @bot.tree.command(name="lockout", description="Launch a 35 Lockout waiting room")
-@app_commands.describe(pokemon_list="Optional list of 35 Pokemon separated by newlines or commas")
+@app_commands.describe(pokemon_list="Optional list of 35 Pokemon")
+@app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
+@app_commands.allowed_installs(guilds=True, users=True)
 async def lockout(interaction: discord.Interaction, pokemon_list: str = None):
     parsed_list = None
 
