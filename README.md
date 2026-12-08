@@ -1,10 +1,20 @@
 # Teto-Yu
-A silly discord bot for 35Pokes OM
+
+## Who am I ?
+
+I am Teto-Yu, a mix between **Kasane Teto** your favorite red Miku and the *new* legendary pokemon **Chi-Yu**
+
+I'm a silly discord bot built for 35Pokes OM
 
 ### Meta "done"
-- 35 Lockout
+- ~~35 Lockout~~ Plan to rework
 
 ### Meta in work
-- 35 Mons UU
+- 35Mons UU
 
--# Read me is not done yet :p
+
+# Credits
+
+- 35Pokes : 
+- *insert bonsoir github*
+Read me is not done yet :p

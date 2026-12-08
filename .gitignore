@@ -1,1 +1,6 @@
+Code/__pycache__/
+__pycache__/
+.venv/
 .env
+*.csv
+/Usage_Data/
