@@ -2,7 +2,10 @@ import discord
 from discord.ext import commands
 from discord import app_commands
 import random 
-import graphic as gr
+from Code import graphic as gr
+
+
+# DISCLAIMER : Vibecoded, might rework on it the future
 
 # Default ordered list of 35 Pokemon for the grid
 ALL_POKEMON = [

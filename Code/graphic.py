@@ -158,3 +158,13 @@ async def _draw_sprite_and_text(session, draw, img, pkmn, x1, y1, x2, y2, cell_s
 # =====================   35 MONS UU   =====================
 # ==========================================================
 
+# png url https://generationssd.co.za/sprites/radred/fezandipity.png
+
+async def generate_35MUU_grid():
+    rows , l_cols , b_cols = 7, 5, 2 
+    cell_size=120
+    m_space= 25
+    side_margin = 10
+    top_margin= 100
+    bottom_margin= 20
+    return
